@@ -1,0 +1,1312 @@
+{
+  "name": "Benin",
+  "slug": "benin",
+  "iso2": "BJ",
+  "accent": "#008751",
+  "capital": "Porto-Novo",
+  "officialName": "Republic of Benin",
+  "tagline": "Cotonou files of President Romuald Wadagni, from the AI-strategy ministry to nursery and primary education",
+  "population": "~14 million (2025 estimate)",
+  "departmentsOnline": 21,
+  "languages": [
+    "French"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "A minister is explicitly charged with the national artificial-intelligence strategy",
+    "Nursery, secondary, and higher education are three ministers",
+    "Twelve departments, with the seat of government in Cotonou, are the map"
+  ],
+  "priorityServices": [
+    "minist-re-de-la-sant",
+    "minist-re-des-enseignements-maternel-et-primaire",
+    "minist-re-de-l-enseignement-secondaire",
+    "minist-re-de-l-enseignement-sup-rieur-et-de-la-recherche-scientifique",
+    "ministre-de-l-conomie-et-des-finances-charg-de-la-coop-ration",
+    "garde-des-sceaux-ministre-de-la-justice-et-de-la-l-gislation"
+  ],
+  "nationalFocus": "Wadagni government in Cotonou: the biometric identity card, three education ministers, and the national AI strategy desk.",
+  "geo": {
+    "levels": [
+      "Department",
+      "Commune",
+      "Arrondissement"
+    ],
+    "regions": [
+      {
+        "name": "Alibori",
+        "districts": [
+          {
+            "name": "Kandi",
+            "areas": [
+              "Kandi",
+              "Banikoara"
+            ]
+          },
+          {
+            "name": "Banikoara",
+            "areas": [
+              "Banikoara",
+              "Kandi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Atakora",
+        "districts": [
+          {
+            "name": "Natitingou",
+            "areas": [
+              "Natitingou",
+              "Tanguiéta"
+            ]
+          },
+          {
+            "name": "Tanguiéta",
+            "areas": [
+              "Tanguiéta",
+              "Natitingou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Atlantique",
+        "districts": [
+          {
+            "name": "Ouidah",
+            "areas": [
+              "Ouidah",
+              "Allada"
+            ]
+          },
+          {
+            "name": "Allada",
+            "areas": [
+              "Allada",
+              "Ouidah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Borgou",
+        "districts": [
+          {
+            "name": "Parakou",
+            "areas": [
+              "Parakou",
+              "Tchaourou"
+            ]
+          },
+          {
+            "name": "Tchaourou",
+            "areas": [
+              "Tchaourou",
+              "Parakou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Collines",
+        "districts": [
+          {
+            "name": "Dassa-Zoumè",
+            "areas": [
+              "Dassa-Zoumè",
+              "Savalou"
+            ]
+          },
+          {
+            "name": "Savalou",
+            "areas": [
+              "Savalou",
+              "Dassa-Zoumè"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Couffo",
+        "districts": [
+          {
+            "name": "Aplahoué",
+            "areas": [
+              "Aplahoué",
+              "Dogbo"
+            ]
+          },
+          {
+            "name": "Dogbo",
+            "areas": [
+              "Dogbo",
+              "Aplahoué"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Donga",
+        "districts": [
+          {
+            "name": "Djougou",
+            "areas": [
+              "Djougou",
+              "Bassila"
+            ]
+          },
+          {
+            "name": "Bassila",
+            "areas": [
+              "Bassila",
+              "Djougou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Littoral",
+        "districts": [
+          {
+            "name": "Cotonou",
+            "areas": [
+              "Cotonou",
+              "Akpakpa"
+            ]
+          },
+          {
+            "name": "Akpakpa",
+            "areas": [
+              "Akpakpa",
+              "Cotonou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mono",
+        "districts": [
+          {
+            "name": "Lokossa",
+            "areas": [
+              "Lokossa",
+              "Comè"
+            ]
+          },
+          {
+            "name": "Comè",
+            "areas": [
+              "Comè",
+              "Lokossa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ouémé",
+        "districts": [
+          {
+            "name": "Porto-Novo",
+            "areas": [
+              "Porto-Novo",
+              "Sèmè-Kpodji"
+            ]
+          },
+          {
+            "name": "Sèmè-Kpodji",
+            "areas": [
+              "Sèmè-Kpodji",
+              "Porto-Novo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plateau",
+        "districts": [
+          {
+            "name": "Pobè",
+            "areas": [
+              "Pobè",
+              "Kétou"
+            ]
+          },
+          {
+            "name": "Kétou",
+            "areas": [
+              "Kétou",
+              "Pobè"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zou",
+        "districts": [
+          {
+            "name": "Abomey",
+            "areas": [
+              "Abomey",
+              "Bohicon"
+            ]
+          },
+          {
+            "name": "Bohicon",
+            "areas": [
+              "Bohicon",
+              "Abomey"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and head of government and names the ministers, who are heard by the Bureau of the National Assembly. There is no prime minister in the current arrangement.",
+  "executive": "Verified 2 December 2026: President Romuald Wadagni, sworn in 2026 after the election that followed Patrice Talon's decision not to run again. The French government page lists Mariam Chabi Talata as vice-president and names a minister of digital transformation charged with the national artificial-intelligence strategy.",
+  "repoDescription": "Benin portal for President Romuald Wadagni's Cotonou government: the biometric identity card and the ministry charged with the national AI strategy. By Imran Ahmed.",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Gouvernement_du_B%C3%A9nin",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "minist-re-de-la-sant",
+      "name": "Ministère de la Santé",
+      "description": "Benjamin Hounkpatin is minister of health. Public hospitals and the vaccination card are this ministry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Carnet de vaccination",
+          "description": "Carnet de vaccination is filed with Ministère de la Santé. Benjamin Hounkpatin is minister of health. Public hospitals and the vaccination card are this ministry."
+        },
+        {
+          "name": "Fiche hôpital",
+          "description": "Fiche hôpital is filed with Ministère de la Santé. Benjamin Hounkpatin is minister of health. Public hospitals and the vaccination card are this ministry."
+        },
+        {
+          "name": "Certificat médical",
+          "description": "Certificat médical is filed with Ministère de la Santé. Benjamin Hounkpatin is minister of health. Public hospitals and the vaccination card are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Carnet de vaccination file, so Ministère de la Santé sends the applicant back.",
+        "Fiche hôpital slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat médical was issued without the stamp Ministère de la Santé requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministère de la Santé will not open a Carnet de vaccination file from a phone photo alone.",
+        "Keep the stamped receipt for Fiche hôpital with the carte nationale d'identité biométrique until Ministère de la Santé marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de vaccination",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carnet de vaccination",
+              "body": "Benjamin Hounkpatin is minister of health. Public hospitals and the vaccination card are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Carnet de vaccination form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carnet de vaccination receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "minist-re-des-enseignements-maternel-et-primaire",
+      "name": "Ministère des Enseignements maternel et primaire",
+      "description": "Armand Kouyema Nata holds nursery and primary education, the first school desk. Secondary and higher education are other ministers.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Inscription au primaire",
+          "description": "Inscription au primaire is filed with Ministère des Enseignements maternel et primaire. Armand Kouyema Nata holds nursery and primary education, the first school desk. Secondary and higher education are other ministers."
+        },
+        {
+          "name": "Certificat d'études primaires",
+          "description": "Certificat d'études primaires is filed with Ministère des Enseignements maternel et primaire. Armand Kouyema Nata holds nursery and primary education, the first school desk. Secondary and higher education are other ministers."
+        },
+        {
+          "name": "Dossier enseignant",
+          "description": "Dossier enseignant is filed with Ministère des Enseignements maternel et primaire. Armand Kouyema Nata holds nursery and primary education, the first school desk. Secondary and higher education are other ministers."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Inscription au primaire file, so Ministère des Enseignements maternel et primaire sends the applicant back.",
+        "Certificat d'études primaires slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier enseignant was issued without the stamp Ministère des Enseignements maternel et primaire requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministère des Enseignements maternel et primaire will not open a Inscription au primaire file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat d'études primaires with the carte nationale d'identité biométrique until Ministère des Enseignements maternel et primaire marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription au primaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription au primaire",
+              "body": "Armand Kouyema Nata holds nursery and primary education, the first school desk. Secondary and higher education are other ministers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Inscription au primaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription au primaire receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "minist-re-de-l-enseignement-secondaire",
+      "name": "Ministère de l'Enseignement secondaire",
+      "description": "Adéyèmi Clément Kouchadé holds secondary education, separate from nursery and primary.",
+      "icon": "BookOpen",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Inscription au collège",
+          "description": "Inscription au collège is filed with Ministère de l'Enseignement secondaire. Adéyèmi Clément Kouchadé holds secondary education, separate from nursery and primary."
+        },
+        {
+          "name": "Relevé du baccalauréat",
+          "description": "Relevé du baccalauréat is filed with Ministère de l'Enseignement secondaire. Adéyèmi Clément Kouchadé holds secondary education, separate from nursery and primary."
+        },
+        {
+          "name": "Mutation d'enseignant",
+          "description": "Mutation d'enseignant is filed with Ministère de l'Enseignement secondaire. Adéyèmi Clément Kouchadé holds secondary education, separate from nursery and primary."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Inscription au collège file, so Ministère de l'Enseignement secondaire sends the applicant back.",
+        "Relevé du baccalauréat slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Mutation d'enseignant was issued without the stamp Ministère de l'Enseignement secondaire requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministère de l'Enseignement secondaire will not open a Inscription au collège file from a phone photo alone.",
+        "Keep the stamped receipt for Relevé du baccalauréat with the carte nationale d'identité biométrique until Ministère de l'Enseignement secondaire marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription au collège",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription au collège",
+              "body": "Adéyèmi Clément Kouchadé holds secondary education, separate from nursery and primary. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Inscription au collège form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription au collège receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minist-re-de-l-enseignement-sup-rieur-et-de-la-recherche-scientifique",
+      "name": "Ministère de l'Enseignement supérieur et de la Recherche scientifique",
+      "description": "Sèdami Mèdégan Fagla holds higher education, scientific research, and technical training.",
+      "icon": "University",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Inscription universitaire",
+          "description": "Inscription universitaire is filed with Ministère de l'Enseignement supérieur et de la Recherche scientifique. Sèdami Mèdégan Fagla holds higher education, scientific research, and technical training."
+        },
+        {
+          "name": "Équivalence de diplôme",
+          "description": "Équivalence de diplôme is filed with Ministère de l'Enseignement supérieur et de la Recherche scientifique. Sèdami Mèdégan Fagla holds higher education, scientific research, and technical training."
+        },
+        {
+          "name": "Dossier de recherche",
+          "description": "Dossier de recherche is filed with Ministère de l'Enseignement supérieur et de la Recherche scientifique. Sèdami Mèdégan Fagla holds higher education, scientific research, and technical training."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Inscription universitaire file, so Ministère de l'Enseignement supérieur et de la Recherche scientifique sends the applicant back.",
+        "Équivalence de diplôme slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de recherche was issued without the stamp Ministère de l'Enseignement supérieur et de la Recherche scientifique requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministère de l'Enseignement supérieur et de la Recherche scientifique will not open a Inscription universitaire file from a phone photo alone.",
+        "Keep the stamped receipt for Équivalence de diplôme with the carte nationale d'identité biométrique until Ministère de l'Enseignement supérieur et de la Recherche scientifique marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription universitaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription universitaire",
+              "body": "Sèdami Mèdégan Fagla holds higher education, scientific research, and technical training. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Inscription universitaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription universitaire receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-l-conomie-et-des-finances-charg-de-la-coop-ration",
+      "name": "Ministre de l'Économie et des Finances, chargé de la Coopération",
+      "description": "Aristide Médenou holds economy, finance, and cooperation. The Direction générale des Impôts is the tax counter.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Attestation fiscale",
+          "description": "Attestation fiscale is filed with Ministre de l'Économie et des Finances, chargé de la Coopération. Aristide Médenou holds economy, finance, and cooperation. The Direction générale des Impôts is the tax counter."
+        },
+        {
+          "name": "Déclaration d'impôts",
+          "description": "Déclaration d'impôts is filed with Ministre de l'Économie et des Finances, chargé de la Coopération. Aristide Médenou holds economy, finance, and cooperation. The Direction générale des Impôts is the tax counter."
+        },
+        {
+          "name": "Dossier de coopération",
+          "description": "Dossier de coopération is filed with Ministre de l'Économie et des Finances, chargé de la Coopération. Aristide Médenou holds economy, finance, and cooperation. The Direction générale des Impôts is the tax counter."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Attestation fiscale file, so Ministre de l'Économie et des Finances, chargé de la Coopération sends the applicant back.",
+        "Déclaration d'impôts slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de coopération was issued without the stamp Ministre de l'Économie et des Finances, chargé de la Coopération requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de l'Économie et des Finances, chargé de la Coopération will not open a Attestation fiscale file from a phone photo alone.",
+        "Keep the stamped receipt for Déclaration d'impôts with the carte nationale d'identité biométrique until Ministre de l'Économie et des Finances, chargé de la Coopération marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attestation fiscale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Attestation fiscale",
+              "body": "Aristide Médenou holds economy, finance, and cooperation. The Direction générale des Impôts is the tax counter. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Attestation fiscale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Attestation fiscale receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "garde-des-sceaux-ministre-de-la-justice-et-de-la-l-gislation",
+      "name": "Garde des Sceaux, ministre de la Justice et de la Législation",
+      "description": "Yvon Détchénou is keeper of the seals and minister of justice and legislation. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is filed with Garde des Sceaux, ministre de la Justice et de la Législation. Yvon Détchénou is keeper of the seals and minister of justice and legislation. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Copie d'acte",
+          "description": "Copie d'acte is filed with Garde des Sceaux, ministre de la Justice et de la Législation. Yvon Détchénou is keeper of the seals and minister of justice and legislation. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Avis juridique",
+          "description": "Avis juridique is filed with Garde des Sceaux, ministre de la Justice et de la Législation. Yvon Détchénou is keeper of the seals and minister of justice and legislation. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Casier judiciaire file, so Garde des Sceaux, ministre de la Justice et de la Législation sends the applicant back.",
+        "Copie d'acte slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Avis juridique was issued without the stamp Garde des Sceaux, ministre de la Justice et de la Législation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Garde des Sceaux, ministre de la Justice et de la Législation will not open a Casier judiciaire file from a phone photo alone.",
+        "Keep the stamped receipt for Copie d'acte with the carte nationale d'identité biométrique until Garde des Sceaux, ministre de la Justice et de la Législation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Casier judiciaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Casier judiciaire",
+              "body": "Yvon Détchénou is keeper of the seals and minister of justice and legislation. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Casier judiciaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Casier judiciaire receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-des-affaires-trang-res",
+      "name": "Ministre des Affaires étrangères",
+      "description": "Corinne Amori Brunet holds foreign affairs. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Enregistrement consulaire",
+          "description": "Enregistrement consulaire is filed with Ministre des Affaires étrangères. Corinne Amori Brunet holds foreign affairs. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is filed with Ministre des Affaires étrangères. Corinne Amori Brunet holds foreign affairs. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Note de visa",
+          "description": "Note de visa is filed with Ministre des Affaires étrangères. Corinne Amori Brunet holds foreign affairs. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Enregistrement consulaire file, so Ministre des Affaires étrangères sends the applicant back.",
+        "Légalisation slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note de visa was issued without the stamp Ministre des Affaires étrangères requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre des Affaires étrangères will not open a Enregistrement consulaire file from a phone photo alone.",
+        "Keep the stamped receipt for Légalisation with the carte nationale d'identité biométrique until Ministre des Affaires étrangères marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Enregistrement consulaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Enregistrement consulaire",
+              "body": "Corinne Amori Brunet holds foreign affairs. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Enregistrement consulaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Enregistrement consulaire receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-charg-de-l-int-rieur-et-de-la-s-curit-publique",
+      "name": "Ministre chargé de l'Intérieur et de la Sécurité publique",
+      "description": "Djibril Mama Cissé Moussa is the president's delegate for interior and public security. The biometric identity card starts here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Carte biométrique",
+          "description": "Carte biométrique is filed with Ministre chargé de l'Intérieur et de la Sécurité publique. Djibril Mama Cissé Moussa is the president's delegate for interior and public security. The biometric identity card starts here."
+        },
+        {
+          "name": "Passeport",
+          "description": "Passeport is filed with Ministre chargé de l'Intérieur et de la Sécurité publique. Djibril Mama Cissé Moussa is the president's delegate for interior and public security. The biometric identity card starts here."
+        },
+        {
+          "name": "Certificat de résidence",
+          "description": "Certificat de résidence is filed with Ministre chargé de l'Intérieur et de la Sécurité publique. Djibril Mama Cissé Moussa is the president's delegate for interior and public security. The biometric identity card starts here."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Carte biométrique file, so Ministre chargé de l'Intérieur et de la Sécurité publique sends the applicant back.",
+        "Passeport slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat de résidence was issued without the stamp Ministre chargé de l'Intérieur et de la Sécurité publique requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre chargé de l'Intérieur et de la Sécurité publique will not open a Carte biométrique file from a phone photo alone.",
+        "Keep the stamped receipt for Passeport with the carte nationale d'identité biométrique until Ministre chargé de l'Intérieur et de la Sécurité publique marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte biométrique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte biométrique",
+              "body": "Djibril Mama Cissé Moussa is the president's delegate for interior and public security. The biometric identity card starts here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Carte biométrique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte biométrique receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-charg-de-la-d-fense-nationale",
+      "name": "Ministre chargé de la Défense nationale",
+      "description": "Gildas Agonkan is the president's delegate for national defence. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Certificat de service",
+          "description": "Certificat de service is filed with Ministre chargé de la Défense nationale. Gildas Agonkan is the president's delegate for national defence. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Habilitation défense",
+          "description": "Habilitation défense is filed with Ministre chargé de la Défense nationale. Gildas Agonkan is the president's delegate for national defence. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Note d'incorporation",
+          "description": "Note d'incorporation is filed with Ministre chargé de la Défense nationale. Gildas Agonkan is the president's delegate for national defence. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Certificat de service file, so Ministre chargé de la Défense nationale sends the applicant back.",
+        "Habilitation défense slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note d'incorporation was issued without the stamp Ministre chargé de la Défense nationale requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre chargé de la Défense nationale will not open a Certificat de service file from a phone photo alone.",
+        "Keep the stamped receipt for Habilitation défense with the carte nationale d'identité biométrique until Ministre chargé de la Défense nationale marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de service",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de service",
+              "body": "Gildas Agonkan is the president's delegate for national defence. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Certificat de service form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de service receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-du-tourisme-et-du-commerce-ext-rieur-charg-de-l-industrie",
+      "name": "Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie",
+      "description": "Olushegun Bakari holds tourism, foreign trade, industry, and private investment.",
+      "icon": "Plane",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Licence touristique",
+          "description": "Licence touristique is filed with Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie. Olushegun Bakari holds tourism, foreign trade, industry, and private investment."
+        },
+        {
+          "name": "Enregistrement export",
+          "description": "Enregistrement export is filed with Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie. Olushegun Bakari holds tourism, foreign trade, industry, and private investment."
+        },
+        {
+          "name": "Dossier industriel",
+          "description": "Dossier industriel is filed with Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie. Olushegun Bakari holds tourism, foreign trade, industry, and private investment."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Licence touristique file, so Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie sends the applicant back.",
+        "Enregistrement export slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier industriel was issued without the stamp Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie will not open a Licence touristique file from a phone photo alone.",
+        "Keep the stamped receipt for Enregistrement export with the carte nationale d'identité biométrique until Ministre du Tourisme et du Commerce extérieur, chargé de l'Industrie marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence touristique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licence touristique",
+              "body": "Olushegun Bakari holds tourism, foreign trade, industry, and private investment. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Licence touristique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licence touristique receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-l-agriculture-de-l-levage-et-de-la-p-che",
+      "name": "Ministre de l'Agriculture, de l'Élevage et de la Pêche",
+      "description": "Ady Yéton Bloukounon Goubalan holds agriculture, livestock, and fisheries. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Carte d'agriculteur",
+          "description": "Carte d'agriculteur is filed with Ministre de l'Agriculture, de l'Élevage et de la Pêche. Ady Yéton Bloukounon Goubalan holds agriculture, livestock, and fisheries. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Certificat vétérinaire",
+          "description": "Certificat vétérinaire is filed with Ministre de l'Agriculture, de l'Élevage et de la Pêche. Ady Yéton Bloukounon Goubalan holds agriculture, livestock, and fisheries. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Permis de pêche",
+          "description": "Permis de pêche is filed with Ministre de l'Agriculture, de l'Élevage et de la Pêche. Ady Yéton Bloukounon Goubalan holds agriculture, livestock, and fisheries. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Carte d'agriculteur file, so Ministre de l'Agriculture, de l'Élevage et de la Pêche sends the applicant back.",
+        "Certificat vétérinaire slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permis de pêche was issued without the stamp Ministre de l'Agriculture, de l'Élevage et de la Pêche requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de l'Agriculture, de l'Élevage et de la Pêche will not open a Carte d'agriculteur file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat vétérinaire with the carte nationale d'identité biométrique until Ministre de l'Agriculture, de l'Élevage et de la Pêche marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte d'agriculteur",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte d'agriculteur",
+              "body": "Ady Yéton Bloukounon Goubalan holds agriculture, livestock, and fisheries. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Carte d'agriculteur form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte d'agriculteur receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-la-famille-et-de-l-action-sociale",
+      "name": "Ministre de la Famille et de l'Action sociale",
+      "description": "Véronique Tognifodé Mewanou holds family and social action. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Dossier d'aide sociale",
+          "description": "Dossier d'aide sociale is filed with Ministre de la Famille et de l'Action sociale. Véronique Tognifodé Mewanou holds family and social action. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Protection de l'enfance",
+          "description": "Protection de l'enfance is filed with Ministre de la Famille et de l'Action sociale. Véronique Tognifodé Mewanou holds family and social action. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Allocation familiale",
+          "description": "Allocation familiale is filed with Ministre de la Famille et de l'Action sociale. Véronique Tognifodé Mewanou holds family and social action. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Dossier d'aide sociale file, so Ministre de la Famille et de l'Action sociale sends the applicant back.",
+        "Protection de l'enfance slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Allocation familiale was issued without the stamp Ministre de la Famille et de l'Action sociale requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de la Famille et de l'Action sociale will not open a Dossier d'aide sociale file from a phone photo alone.",
+        "Keep the stamped receipt for Protection de l'enfance with the carte nationale d'identité biométrique until Ministre de la Famille et de l'Action sociale marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier d'aide sociale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier d'aide sociale",
+              "body": "Véronique Tognifodé Mewanou holds family and social action. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Dossier d'aide sociale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier d'aide sociale receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-la-d-centralisation-et-de-la-gouvernance-locale",
+      "name": "Ministre de la Décentralisation et de la Gouvernance locale",
+      "description": "Janvier Yahouédéou holds decentralisation and local governance. Commune certificates start here.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Certificat de la mairie",
+          "description": "Certificat de la mairie is filed with Ministre de la Décentralisation et de la Gouvernance locale. Janvier Yahouédéou holds decentralisation and local governance. Commune certificates start here."
+        },
+        {
+          "name": "Acte de naissance",
+          "description": "Acte de naissance is filed with Ministre de la Décentralisation et de la Gouvernance locale. Janvier Yahouédéou holds decentralisation and local governance. Commune certificates start here."
+        },
+        {
+          "name": "Dossier de commune",
+          "description": "Dossier de commune is filed with Ministre de la Décentralisation et de la Gouvernance locale. Janvier Yahouédéou holds decentralisation and local governance. Commune certificates start here."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Certificat de la mairie file, so Ministre de la Décentralisation et de la Gouvernance locale sends the applicant back.",
+        "Acte de naissance slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de commune was issued without the stamp Ministre de la Décentralisation et de la Gouvernance locale requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de la Décentralisation et de la Gouvernance locale will not open a Certificat de la mairie file from a phone photo alone.",
+        "Keep the stamped receipt for Acte de naissance with the carte nationale d'identité biométrique until Ministre de la Décentralisation et de la Gouvernance locale marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de la mairie",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de la mairie",
+              "body": "Janvier Yahouédéou holds decentralisation and local governance. Commune certificates start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Certificat de la mairie form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de la mairie receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-la-culture-des-arts-et-du-patrimoine",
+      "name": "Ministre de la Culture, des Arts et du Patrimoine",
+      "description": "Yassine Latoundji holds culture, arts, and heritage, including the royal sites of Abomey.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Autorisation patrimoniale",
+          "description": "Autorisation patrimoniale is filed with Ministre de la Culture, des Arts et du Patrimoine. Yassine Latoundji holds culture, arts, and heritage, including the royal sites of Abomey."
+        },
+        {
+          "name": "Dossier culturel",
+          "description": "Dossier culturel is filed with Ministre de la Culture, des Arts et du Patrimoine. Yassine Latoundji holds culture, arts, and heritage, including the royal sites of Abomey."
+        },
+        {
+          "name": "Licence de spectacle",
+          "description": "Licence de spectacle is filed with Ministre de la Culture, des Arts et du Patrimoine. Yassine Latoundji holds culture, arts, and heritage, including the royal sites of Abomey."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Autorisation patrimoniale file, so Ministre de la Culture, des Arts et du Patrimoine sends the applicant back.",
+        "Dossier culturel slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence de spectacle was issued without the stamp Ministre de la Culture, des Arts et du Patrimoine requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de la Culture, des Arts et du Patrimoine will not open a Autorisation patrimoniale file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier culturel with the carte nationale d'identité biométrique until Ministre de la Culture, des Arts et du Patrimoine marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Autorisation patrimoniale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Autorisation patrimoniale",
+              "body": "Yassine Latoundji holds culture, arts, and heritage, including the royal sites of Abomey. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Autorisation patrimoniale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Autorisation patrimoniale receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-du-commerce-int-rieur-charg-e-de-la-formalisation-de-l-conomie",
+      "name": "Ministre du Commerce intérieur, chargée de la Formalisation de l'économie",
+      "description": "Shadia Assouma holds internal trade and the formalisation of the economy. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is filed with Ministre du Commerce intérieur, chargée de la Formalisation de l'économie. Shadia Assouma holds internal trade and the formalisation of the economy. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Formalisation d'activité",
+          "description": "Formalisation d'activité is filed with Ministre du Commerce intérieur, chargée de la Formalisation de l'économie. Shadia Assouma holds internal trade and the formalisation of the economy. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Licence commerciale",
+          "description": "Licence commerciale is filed with Ministre du Commerce intérieur, chargée de la Formalisation de l'économie. Shadia Assouma holds internal trade and the formalisation of the economy. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Registre du commerce file, so Ministre du Commerce intérieur, chargée de la Formalisation de l'économie sends the applicant back.",
+        "Formalisation d'activité slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence commerciale was issued without the stamp Ministre du Commerce intérieur, chargée de la Formalisation de l'économie requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre du Commerce intérieur, chargée de la Formalisation de l'économie will not open a Registre du commerce file from a phone photo alone.",
+        "Keep the stamped receipt for Formalisation d'activité with the carte nationale d'identité biométrique until Ministre du Commerce intérieur, chargée de la Formalisation de l'économie marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registre du commerce",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registre du commerce",
+              "body": "Shadia Assouma holds internal trade and the formalisation of the economy. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Registre du commerce form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registre du commerce receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-la-transformation-digitale-et-de-l-innovation-charg-de-la-strat-gie-",
+      "name": "Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle",
+      "description": "Mahouna Aklogan holds digital transformation and the national artificial-intelligence strategy, a named charge in this cabinet.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Compte de service numérique",
+          "description": "Compte de service numérique is filed with Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle. Mahouna Aklogan holds digital transformation and the national artificial-intelligence strategy, a named charge in this cabinet."
+        },
+        {
+          "name": "Dossier stratégie IA",
+          "description": "Dossier stratégie IA is filed with Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle. Mahouna Aklogan holds digital transformation and the national artificial-intelligence strategy, a named charge in this cabinet."
+        },
+        {
+          "name": "Plainte télécom",
+          "description": "Plainte télécom is filed with Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle. Mahouna Aklogan holds digital transformation and the national artificial-intelligence strategy, a named charge in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Compte de service numérique file, so Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle sends the applicant back.",
+        "Dossier stratégie IA slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Plainte télécom was issued without the stamp Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle will not open a Compte de service numérique file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier stratégie IA with the carte nationale d'identité biométrique until Ministre de la Transformation digitale et de l'Innovation, chargé de la Stratégie nationale d'intelligence artificielle marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Compte de service numérique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Compte de service numérique",
+              "body": "Mahouna Aklogan holds digital transformation and the national artificial-intelligence strategy, a named charge in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Compte de service numérique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Compte de service numérique receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-l-nergie-de-l-eau-et-des-mines",
+      "name": "Ministre de l'Énergie, de l'Eau et des Mines",
+      "description": "Édouard Dahome holds energy, water, and mines. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Contrat d'électricité",
+          "description": "Contrat d'électricité is filed with Ministre de l'Énergie, de l'Eau et des Mines. Édouard Dahome holds energy, water, and mines. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Branchement d'eau",
+          "description": "Branchement d'eau is filed with Ministre de l'Énergie, de l'Eau et des Mines. Édouard Dahome holds energy, water, and mines. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Permis minier",
+          "description": "Permis minier is filed with Ministre de l'Énergie, de l'Eau et des Mines. Édouard Dahome holds energy, water, and mines. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Contrat d'électricité file, so Ministre de l'Énergie, de l'Eau et des Mines sends the applicant back.",
+        "Branchement d'eau slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permis minier was issued without the stamp Ministre de l'Énergie, de l'Eau et des Mines requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de l'Énergie, de l'Eau et des Mines will not open a Contrat d'électricité file from a phone photo alone.",
+        "Keep the stamped receipt for Branchement d'eau with the carte nationale d'identité biométrique until Ministre de l'Énergie, de l'Eau et des Mines marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrat d'électricité",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Contrat d'électricité",
+              "body": "Édouard Dahome holds energy, water, and mines. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Contrat d'électricité form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Contrat d'électricité receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-du-cadre-de-vie-et-des-transports-charg-du-d-veloppement-durable",
+      "name": "Ministre du Cadre de vie et des Transports, chargé du Développement durable",
+      "description": "Georges Alé holds the living environment, transport, and sustainable development.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is filed with Ministre du Cadre de vie et des Transports, chargé du Développement durable. Georges Alé holds the living environment, transport, and sustainable development."
+        },
+        {
+          "name": "Permis de construire",
+          "description": "Permis de construire is filed with Ministre du Cadre de vie et des Transports, chargé du Développement durable. Georges Alé holds the living environment, transport, and sustainable development."
+        },
+        {
+          "name": "Dossier transport",
+          "description": "Dossier transport is filed with Ministre du Cadre de vie et des Transports, chargé du Développement durable. Georges Alé holds the living environment, transport, and sustainable development."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Permis de conduire file, so Ministre du Cadre de vie et des Transports, chargé du Développement durable sends the applicant back.",
+        "Permis de construire slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier transport was issued without the stamp Ministre du Cadre de vie et des Transports, chargé du Développement durable requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre du Cadre de vie et des Transports, chargé du Développement durable will not open a Permis de conduire file from a phone photo alone.",
+        "Keep the stamped receipt for Permis de construire with the carte nationale d'identité biométrique until Ministre du Cadre de vie et des Transports, chargé du Développement durable marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de conduire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis de conduire",
+              "body": "Georges Alé holds the living environment, transport, and sustainable development. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Permis de conduire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis de conduire receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-des-pme-et-de-la-promotion-de-l-emploi",
+      "name": "Ministre des PME et de la Promotion de l'emploi",
+      "description": "Awaou Baco holds small and medium enterprises, employment, and vocational training.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Immatriculation PME",
+          "description": "Immatriculation PME is filed with Ministre des PME et de la Promotion de l'emploi. Awaou Baco holds small and medium enterprises, employment, and vocational training."
+        },
+        {
+          "name": "Offre d'emploi public",
+          "description": "Offre d'emploi public is filed with Ministre des PME et de la Promotion de l'emploi. Awaou Baco holds small and medium enterprises, employment, and vocational training."
+        },
+        {
+          "name": "Dossier de formation",
+          "description": "Dossier de formation is filed with Ministre des PME et de la Promotion de l'emploi. Awaou Baco holds small and medium enterprises, employment, and vocational training."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Immatriculation PME file, so Ministre des PME et de la Promotion de l'emploi sends the applicant back.",
+        "Offre d'emploi public slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de formation was issued without the stamp Ministre des PME et de la Promotion de l'emploi requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre des PME et de la Promotion de l'emploi will not open a Immatriculation PME file from a phone photo alone.",
+        "Keep the stamped receipt for Offre d'emploi public with the carte nationale d'identité biométrique until Ministre des PME et de la Promotion de l'emploi marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Immatriculation PME",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Immatriculation PME",
+              "body": "Awaou Baco holds small and medium enterprises, employment, and vocational training. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Immatriculation PME form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Immatriculation PME receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-de-la-communication-charg-e-des-m-dias",
+      "name": "Ministre de la Communication, chargée des Médias",
+      "description": "Aurélie Adam Soulé holds communication and the media. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Radio",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Déclaration de presse",
+          "description": "Déclaration de presse is filed with Ministre de la Communication, chargée des Médias. Aurélie Adam Soulé holds communication and the media. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Licence média",
+          "description": "Licence média is filed with Ministre de la Communication, chargée des Médias. Aurélie Adam Soulé holds communication and the media. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Plainte diffusion",
+          "description": "Plainte diffusion is filed with Ministre de la Communication, chargée des Médias. Aurélie Adam Soulé holds communication and the media. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Déclaration de presse file, so Ministre de la Communication, chargée des Médias sends the applicant back.",
+        "Licence média slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Plainte diffusion was issued without the stamp Ministre de la Communication, chargée des Médias requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre de la Communication, chargée des Médias will not open a Déclaration de presse file from a phone photo alone.",
+        "Keep the stamped receipt for Licence média with the carte nationale d'identité biométrique until Ministre de la Communication, chargée des Médias marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration de presse",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Déclaration de presse",
+              "body": "Aurélie Adam Soulé holds communication and the media. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Déclaration de presse form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Déclaration de presse receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministre-des-sports-et-de-l-engagement-civique",
+      "name": "Ministre des Sports et de l'Engagement civique",
+      "description": "Benoît Dato holds sports and civic engagement. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Agrément de fédération",
+          "description": "Agrément de fédération is filed with Ministre des Sports et de l'Engagement civique. Benoît Dato holds sports and civic engagement. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Programme jeunesse",
+          "description": "Programme jeunesse is filed with Ministre des Sports et de l'Engagement civique. Benoît Dato holds sports and civic engagement. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        },
+        {
+          "name": "Autorisation d'événement",
+          "description": "Autorisation d'événement is filed with Ministre des Sports et de l'Engagement civique. Benoît Dato holds sports and civic engagement. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité biométrique spelling does not match the Agrément de fédération file, so Ministre des Sports et de l'Engagement civique sends the applicant back.",
+        "Programme jeunesse slots in Porto-Novo fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Autorisation d'événement was issued without the stamp Ministre des Sports et de l'Engagement civique requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité biométrique. Ministre des Sports et de l'Engagement civique will not open a Agrément de fédération file from a phone photo alone.",
+        "Keep the stamped receipt for Programme jeunesse with the carte nationale d'identité biométrique until Ministre des Sports et de l'Engagement civique marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agrément de fédération",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Agrément de fédération",
+              "body": "Benoît Dato holds sports and civic engagement. Residents open the file in Porto-Novo and must show the carte nationale d'identité biométrique. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité biométrique to the form",
+              "body": "The name and number on the carte nationale d'identité biométrique must match the Agrément de fédération form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Agrément de fédération receipt before you leave Porto-Novo. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
